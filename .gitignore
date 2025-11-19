@@ -1,0 +1,43 @@
+# Ignore build outputs
+[Bb]in/
+[Oo]bj/
+out/
+publish/
+
+# Visual Studio temporary files, build results, and
+# user-specific files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider/IDE
+.idea/
+*.DotSettings.user
+
+# Visual Studio test results
+TestResults/
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+packages.lock.json
+
+# VS Code
+.vscode/
+
+# Logs, databases, and temporary files
+*.log
+*.db
+Thumbs.db
+*.DS_Store
+
+# Compiled binaries and debug symbols (avoid committing build artifacts)
+*.dll
+*.exe
+*.pdb
+
+# Other generated files
+*.class
